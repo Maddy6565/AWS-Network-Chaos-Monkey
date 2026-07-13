@@ -159,4 +159,3 @@ def lambda_handler(event, context):
     print("Chaos event completed.")
     return {"status": "done", "event_id": event_id}
 
-    # This is testing
